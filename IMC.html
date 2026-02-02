@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<script src="IMC.js"></script>
+<link rel="stylesheet" href="IMC.css"></link>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        <label for="quilogramas">KG:</label>
+        <input type="number" id="quilogramas" name="quilogramas">
+
+        <label for="altura">Altura(metros):</label>
+        <input type="number" step="0.01" id="altura" name="altura">
+        
+        <p id="resultado"></p>
+        <p id="classificação"></p>
+        
+        <button onclick="calcularIMC() ">Calcular</button>
+    </form>
+    
+    <h1>Instruções:</h1>
+        
+    <ul>
+        <li>Não colocar letras ao invés de números, somente estes são válidos pelo sistema.</li>
+        <li>Não calcular sem nenhuma numeração nos campos. Caso contrário, não obterá resultado algum.</li>
+        <li>Em "Altura(metros):" coloque com a virgula quantos metros e centimetros você mede, e não sem a vírgula.</li>
+    </ul> 
+
+    <h1>Histórico de cálculos:</h1>
+    <p id="result">1.</p>
+    <p id="result2">2.</p>
+    <p id="result3">3.</p>
+    <p>...</p>
+</body>
+</html> 
